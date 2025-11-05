@@ -1,0 +1,3 @@
+[build]
+  command = "echo 'Este é um deploy via drag-and-drop; não há build.'"
+  publish = "."
